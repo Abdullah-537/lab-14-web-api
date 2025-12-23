@@ -1,0 +1,26 @@
+@lab_14_web_api_HostAddress = http://localhost:5106
+
+### Get Weather (if you have WeatherForecast controller)
+GET {{lab_14_web_api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+### Get All Books
+GET {{lab_14_web_api_HostAddress}}/Books
+Accept: application/json
+
+### Get Book by ID
+GET {{lab_14_web_api_HostAddress}}/Books/1
+Accept: application/json
+
+### Create New Book
+POST {{lab_14_web_api_HostAddress}}/Books
+Accept: application/json
+
+
+### Update Book
+PUT {{lab_14_web_api_HostAddress}}/Books/1
+Accept: application/json
+
+### Delete Book
+DELETE {{lab_14_web_api_HostAddress}}/Books/1
+Accept: application/json
